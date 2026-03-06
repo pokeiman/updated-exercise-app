@@ -1,0 +1,112 @@
+/* Pokeiman - Styles for the Exercise Tracker app based on my Figma design :) */
+
+body {
+  /* matching the dark theme from the figma file */
+  background-color: #121212; 
+  color: #ffffff;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+}
+
+/* keeping the app centered like a mobile screen */
+.App {
+  width: 100%;
+  max-width: 400px;
+  padding: 40px 20px;
+  box-sizing: border-box;
+}
+
+.menu-title {
+  font-size: 28px;
+  margin-bottom: 30px;
+  text-align: left;
+}
+
+.menu-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.menu-buttons button {
+  background-color: #2c2c2e; 
+  color: #ffffff;
+  border: none;
+  padding: 18px;
+  border-radius: 14px; /* slightly rounder edges */
+  font-size: 16px;
+  font-weight: 600;
+  text-align: left;
+  cursor: pointer;
+}
+
+.header {
+  display: flex;
+  justify-content: flex-start;
+  margin-bottom: 20px;
+}
+
+.back-button {
+  background: none;
+  border: none;
+  color: #a0a0a5;
+  font-size: 16px;
+  cursor: pointer;
+  padding: 0;
+}
+
+.exercise-screen {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 20px;
+}
+
+.exercise-screen h2 {
+  font-size: 32px;
+  margin-bottom: 50px;
+}
+
+/* making the main number huge */
+.counter {
+  font-size: 75px;
+  font-weight: bold;
+  color: #ffffff;
+  margin-bottom: 70px;
+}
+
+.button-group {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  width: 100%;
+}
+
+.primary-btn {
+  /* the main blue accent color */
+  background-color: #5e5ce6; 
+  color: #ffffff;
+  border: none;
+  padding: 15px 30px;
+  border-radius: 14px;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+  flex: 1;
+}
+
+.secondary-btn {
+  background-color: #2c2c2e; 
+  color: #ffffff;
+  border: none;
+  padding: 15px 30px;
+  border-radius: 14px;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+  flex: 1;
+}
